@@ -37,6 +37,11 @@ Use at your own risk. I accept no responsibility for any damages caused by using
 
 ## Release Notes:
 
+#### 1.1.2
+
+- Fixed an issue where speakers could keep powering on by themselves
+- Maintenance update with improved stability
+
 #### 1.1.1
 
 - Updated app image

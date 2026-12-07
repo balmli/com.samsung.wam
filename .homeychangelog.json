@@ -1,4 +1,7 @@
 {
+  "1.1.2": {
+    "en": "Fixed an issue where speakers could keep powering on by themselves. Maintenance update with improved stability."
+  },
   "1.1.1": {
     "en": "Updated app image. Updated pairing screen. "
   },
