@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/balmli/com.samsung.wam#readme",
   "dependencies": {
-    "http.min": "^2.0.1",
+    "http.min": "^2.1.0",
     "xml2js": "^0.6.2"
   }
 }
