@@ -39,7 +39,7 @@ There is no automated test suite. CI checks JavaScript syntax with `node --check
 
 ## CI
 
-GitHub Actions (`.github/workflows/validate.yml`) runs on pushes to `master` and on pull requests: `npm ci`, a JavaScript syntax check and Homey `publish`-level validation.
+GitHub Actions (`.github/workflows/validate.yml`) runs on pushes to `main` and on pull requests: `npm ci`, a JavaScript syntax check and Homey `publish`-level validation.
 
 ## Releasing
 
